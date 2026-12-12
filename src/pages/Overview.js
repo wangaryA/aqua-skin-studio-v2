@@ -78,51 +78,6 @@ function Overview() {
 
           <div className="staff-grid">
 
-            {/* Tara Pennington */}
-            <div className="staff-card">
-              <div className="staff-photo-wrap">
-                <img src="/images/tara-pennington.jpg" alt="Tara Pennington" className="staff-photo" />
-              </div>
-              <div className="staff-info">
-                <h3 className="staff-name">Tara Pennington</h3>
-                <p className="staff-title">Licensed Master Aesthetician, Certified Medical Assistant</p>
-                <p>
-                  Tara is a Licensed Master Aesthetician and Certified Medical Assistant with
-                  over 10 years of specialized experience in medical and cosmetic dermatology.
-                  She received her foundational aesthetics training at the Euro Institute of
-                  Skin Care and advanced medical esthetics training at the Washington Laser
-                  Institute, along with her medical assisting education from Pima Medical
-                  Institute, Seattle.
-                </p>
-                <p>
-                  Tara has treated a wide variety of skin types and conditions using
-                  cutting-edge technologies, including multiple lasers for rejuvenation and
-                  resurfacing, chemical peels, microneedling (including RFMN), HydraFacials,
-                  regenerative aesthetics, laser hair removal, and other state-of-the-art
-                  cosmetic devices. Before focusing full-time on aesthetics, she worked
-                  alongside leading Seattle-area dermatologists, including Dr. Sarah E. Dick
-                  and Dr. Renata M. Jenkin at Madrona Dermatology, as a Certified Medical
-                  Assistant, Mohs surgical technician at Skin Surgery Center, and in dual
-                  roles at Newvue Plastic Surgery. This clinical foundation gave her deep
-                  expertise in both medical and cosmetic dermatology practices.
-                </p>
-                <p>
-                  Passionate about delivering exceptional, personalized care, Tara creates
-                  tailored treatment plans that blend premium skincare regimens with the
-                  latest technology. Her clinical specialties include hyperpigmentation,
-                  acne management, anti-aging, vascular concerns, unwanted hair or hair
-                  restoration, scarring, and stretch marks.
-                </p>
-                <p>
-                  A lifelong Pacific Northwest native who grew up in Edmonds, Tara is excited
-                  to bring her expertise to the Mukilteo community. In her free time, she
-                  enjoys writing music, reading, and spending quality time in nature with her
-                  son. Tara's schedule at Aqua is typically 3 to 4 days a week, by
-                  appointment only.
-                </p>
-              </div>
-            </div>
-
             {/* Rachel Phillips */}
             <div className="staff-card">
               <div className="staff-photo-wrap">

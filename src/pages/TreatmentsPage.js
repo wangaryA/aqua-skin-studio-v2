@@ -42,8 +42,7 @@ const treatments = [
   {
     category: 'Advanced Treatments',
     items: [
-      { name: 'Dr. Pen Micro Needling + Custom Skin Boosters from Milan, Italy', description: '' },
-      { name: 'PRX Derm Perfection', description: '' },
+      { name: 'Microneedling', description: '' },
       { name: 'SkinMedica Vitalize Peel', description: '' },
       { name: 'SkinMedica Illuminize Peel', description: '' },
       { name: 'BioRePeel BLUE', description: '' },

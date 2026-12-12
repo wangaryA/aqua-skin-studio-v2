@@ -43,11 +43,11 @@ function Navbar() {
 
         {/* Nav links — RIGHT */}
         <ul className="nav-links">
-          <li><Link to="/overview">About</Link></li>
           <li><Link to="/treatments">Treatments</Link></li>
           <li><Link to="/enhancements">Enhancements</Link></li>
           <li><Link to="/providers">Medical Aesthetics & Longevity</Link></li>
           <li><Link to="/products">Products</Link></li>
+          <li><Link to="/overview">About</Link></li>
           <li><Link to="/contact">Contact</Link></li>
           <li className="nav-book"><Link to="/appointments">Book</Link></li>
         </ul>
@@ -65,11 +65,11 @@ function Navbar() {
 
         {/* Mobile full-screen menu */}
         <ul className={`nav-mobile ${mobileMenuOpen ? 'open' : ''}`}>
-          <li><Link to="/overview">About</Link></li>
           <li><Link to="/treatments">Treatments</Link></li>
           <li><Link to="/enhancements">Enhancements</Link></li>
           <li><Link to="/providers">Medical Aesthetics & Longevity</Link></li>
           <li><Link to="/products">Products</Link></li>
+          <li><Link to="/overview">About</Link></li>
           <li><Link to="/contact">Contact</Link></li>
           <li className="nav-book"><Link to="/appointments">Book</Link></li>
         </ul>
