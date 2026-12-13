@@ -29,7 +29,6 @@ function Providers() {
               <img src="/images/eve-stern.png" alt="Eve Stern, RN, MS, LMA" />
             </div>
             <div className="provider-info">
-              <div className="provider-tag">Now Booking — First Day July 7th</div>
               <h2>Eve Stern, RN, MS, LMA</h2>
               <p className="provider-title">Aesthetic Nurse Injector &amp; Master Aesthetician</p>
               <p className="provider-location">
@@ -44,20 +43,10 @@ function Providers() {
               </p>
               <div className="provider-actions">
                 <a
-                  href="https://www.vagaro.com/aquaskinandbodystudio"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-primary"
-                >
-                  Book with Us
-                </a>
-                <a
-                  href="https://www.enhanceskinandbrow.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:HELLO@aquaskinandbodystudio.com?subject=Eve%27s%20Availability"
                   className="provider-gallery-link"
                 >
-                  enhanceskinandbrow.com →
+                  Email for Eve's availability: HELLO@aquaskinandbodystudio.com
                 </a>
               </div>
             </div>
